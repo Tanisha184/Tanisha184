@@ -1,13 +1,10 @@
 Cloud & Platform Engineer at Oneiroi Systems.
 
-I build and operate production web platforms across **AWS, Cloudflare, and GitHub Actions**, working with infrastructure, CI/CD, edge hosting, object storage/CDN, secrets, and production troubleshooting.
+I design, ship, and run production platforms cloud infrastructure, CI/CD, edge hosting, and day-to-day operations. At Oneiroi I work across AWS and Cloudflare: Terraform-managed infra, Workers/Pages apps, storage and data (S3, R2, D1, RDS), and the pipelines that keep product and AI features reliable in production.
 
-**AWS:** Terraform, VPC, IAM, EC2, ECS, Lambda, S3, RDS
-**Cloudflare:** Workers, R2, D1, Pages, Email Routing
+Stack: AWS (Terraform, VPC, IAM, EC2, ECS, Lambda, S3, RDS) · Cloudflare (Workers, R2, D1, Pages, Email Routing) · GitHub Actions.
 
-I also build LLM-integrated business pipelines with rules-driven model routing.
-
-BSc Computer Science, BRAC University. Undergraduate thesis in network intrusion detection.
+BSc Computer Science, BRAC University.
 
 Open to remote cloud engineering and cloud operations roles.
 
