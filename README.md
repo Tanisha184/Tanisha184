@@ -1,11 +1,5 @@
-Cloud & Platform Engineer at Oneiroi Systems.
-
-I design, ship, and run production platforms cloud infrastructure, CI/CD, edge hosting, and day-to-day operations. At Oneiroi I work across AWS and Cloudflare: Terraform-managed infra, Workers/Pages apps, storage and data (S3, R2, D1, RDS), and the pipelines that keep product and AI features reliable in production.
-
-Stack: AWS (Terraform, VPC, IAM, EC2, ECS, Lambda, S3, RDS) · Cloudflare (Workers, R2, D1, Pages, Email Routing) · GitHub Actions.
-
-BSc Computer Science, BRAC University.
-
-Open to remote cloud engineering and cloud operations roles.
+Software Engineer at Oneiroi Systems. I build and operate production web platforms with TypeScript, React, Astro, and Cloudflare (Workers, Pages, D1, R2), including LLM-backed product features and GitHub Actions CI/CD. BSc Computer Science, BRAC University. Open to full-stack / platform roles (remote or Dhaka).
 
 **Engineering notes:** https://tanisha184.github.io
+
+**Building:** [Mira Builder](https://oneiroisystems.com/make) — talk or type your site live on Cloudflare.
