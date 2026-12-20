@@ -2,4 +2,4 @@ Software Engineer at Oneiroi Systems. I build and operate production web platfor
 
 **Engineering notes:** https://tanisha184.github.io
 
-**Building:** [Mira Builder](https://oneiroisystems.com/make) — talk or type your site live on Cloudflare.
+**Building:** [Mira](https://oneiroisystems.com) — builds your site and catalog, runs social ads, and automates customer replies and follow ups.
